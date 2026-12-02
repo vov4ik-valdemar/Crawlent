@@ -81,6 +81,13 @@ The repository contains the following project materials:
 - Four screenshots of the application interface: Dashboard, SEO Audit, Internal Linking and SEO Report.
 - Project documentation and testing information.
 
+### Project Documentation
+
+- [Test Cases and Testing Results](./TEST_CASES.md)
+- [Bug Report and Improvement Proposals](./BUG_REPORT.md)
+- [PowerPoint Presentation](./Crawlent_KPIZ_Presentation_Updated.pptx)
+- [Prototype Screenshots](https://github.com/vov4ik-valdemar/Crawlent/tree/main)
+
 ## Testing and Feedback
 
 Crawlent was tested by the developer and another student.
