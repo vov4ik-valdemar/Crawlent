@@ -85,7 +85,7 @@ The repository contains the following project materials:
 
 - [Test Cases and Testing Results](./TEST_CASES.md)
 - [Bug Report and Improvement Proposals](./BUG_REPORT.md)
-- [PowerPoint Presentation](./Crawlent_KPIZ_Presentation_Updated.pptx)
+- [PowerPoint Presentation](./Crawlent%20KPIZ%20Presentation%20Demchuk%20Volodymyr.pptx)
 - [Prototype Screenshots](https://github.com/vov4ik-valdemar/Crawlent/tree/main)
 
 ## Testing and Feedback
