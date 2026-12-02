@@ -73,6 +73,34 @@ Crawlent is designed for Windows desktop computers and laptops.
 
 An active internet connection is required to analyse websites and retrieve their data. Previously exported CSV reports can be opened separately.
 
+## Project Materials
+
+The repository contains the following project materials:
+
+- PowerPoint presentation describing the product, its main features and technical choices.
+- Four screenshots of the application interface: Dashboard, SEO Audit, Internal Linking and SEO Report.
+- Project documentation and testing information.
+
+## Testing and Feedback
+
+Crawlent was tested by the developer and another student.
+
+During peer testing, the application analysed 100 pages of comers.com.ua in 2 minutes and 59 seconds. No functional problems were reported.
+
+The tester suggested the following improvements:
+
+- Optimising crawling performance.
+- Using a warmer colour palette.
+- Adding Ukrainian language support.
+
+## Project Management
+
+[Issue #1 – Prepare and document peer-testing scenarios](https://github.com/vov4ik-valdemar/Crawlent/issues/1)
+
+## AI Tools Disclosure
+
+ChatGPT was used to organise project ideas, improve English wording and assist with presentation preparation. The application screenshots, analysis results and peer feedback are based on actual project work.
+
 ## Project Author
 
 **Volodymyr Demchuk**
